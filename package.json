@@ -1,0 +1,34 @@
+{
+  "name": "kdauto-fill",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "wxt build",
+    "firefox": "wxt build -b firefox --mv3",
+    "dev": "wxt",
+    "check": "wxt prepare && tsc --noEmit",
+    "test": "tsx test.ts"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "^1.5.4",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.7.1",
+    "class-variance-authority": "^0.7.1",
+    "jsdom": "^31.3.0",
+    "lucide-react": "^1.94.0",
+    "papaparse": "^5.7.2",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^3.4.19",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "wxt": "^0.21.5"
+  }
+}
